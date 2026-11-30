@@ -1,0 +1,10 @@
+.env
+.env.*
+*.provider.json
+*.dll
+*.pdb
+*.wbox
+*.log
+.vs/
+bin/
+obj/
